@@ -33,6 +33,9 @@ const communityImgs = fs.existsSync(path.join(PUB, 'img/comunidad'))
   ? fs.readdirSync(path.join(PUB, 'img/comunidad')).filter(f => /\.(jpe?g|png|webp|avif)$/i.test(f)).sort() : [];
 const ogFile = ['og.jpg', 'og.png'].find(f => fs.existsSync(path.join(PUB, 'img', f)));
 
+// ---------- logo de la marca (public/img/logo.png) ----------
+const LOGO = `<img class="brand__logo" src="${u('img/logo.png')}" alt="" width="44" height="44" decoding="async">`;
+
 // ---------- WhatsApp ----------
 const wa = cfg.whatsapp;
 const waHref = text => (wa.verified && wa.number
@@ -102,7 +105,8 @@ const jsonLd = o => `<script type="application/ld+json">${JSON.stringify(o).repl
 const storeLd = () => ({
   '@context': 'https://schema.org', '@type': 'Store',
   name: cfg.name, description: cfg.description, url: abs(),
-  ...(ogFile ? { image: abs('img/' + ogFile) } : {}),
+  logo: abs('img/logo.png'),
+  image: abs('img/' + (ogFile || 'logo.png')),
   address: { '@type': 'PostalAddress', addressLocality: cfg.location.city, addressRegion: cfg.location.region, addressCountry: cfg.location.country },
   areaServed: [{ '@type': 'City', name: cfg.location.city }, { '@type': 'Country', name: 'Colombia' }],
   sameAs: [cfg.instagram.url],
@@ -130,14 +134,15 @@ function head({ title, desc, path: pth, extra = '', type = 'website' }) {
 <meta name="theme-color" content="#07070a">
 <meta name="color-scheme" content="dark">
 <link rel="canonical" href="${canonical}">
-<link rel="icon" href="${u('img/favicon.svg')}" type="image/svg+xml">
+<link rel="icon" href="${u('img/logo.png')}" type="image/png" sizes="150x150">
+<link rel="apple-touch-icon" href="${u('img/logo.png')}">
 <meta property="og:site_name" content="${esc(cfg.name)}">
 <meta property="og:type" content="${type}">
 <meta property="og:locale" content="es_CO">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${canonical}">
-${ogFile ? `<meta property="og:image" content="${abs('img/' + ogFile)}"><meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
+${ogFile ? `<meta property="og:image" content="${abs('img/' + ogFile)}"><meta name="twitter:card" content="summary_large_image">` : `<meta property="og:image" content="${abs('img/logo.png')}"><meta name="twitter:card" content="summary">`}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@900&display=swap">
@@ -153,7 +158,7 @@ function header() {
 <header class="top" id="top">
   <div class="top__in wrap">
     <a class="brand" href="${u()}" aria-label="${esc(cfg.name)} – inicio">
-      <span class="brand__mark">レゼ</span>
+      ${LOGO}
       <span class="brand__name">REZÉ<small>STORE · MEDELLÍN</small></span>
     </a>
     <nav class="nav" id="nav" aria-label="Principal">
@@ -190,7 +195,7 @@ function footer() {
   return `<footer class="foot">
   <div class="stripes" aria-hidden="true"></div>
   <div class="wrap foot__in">
-    <div><a class="brand" href="${u()}"><span class="brand__mark">レゼ</span><span class="brand__name">REZÉ<small>STORE · MEDELLÍN</small></span></a>
+    <div><a class="brand" href="${u()}">${LOGO}<span class="brand__name">REZÉ<small>STORE · MEDELLÍN</small></span></a>
     <p class="foot__tag">Figuras de anime y cultura geek.<br>Piezas de colección 100% garantizadas.</p></div>
     <div class="foot__col"><h4>Tienda</h4><a href="${u('#catalogo')}">Colección</a><a href="${u('#destacados')}">Destacados</a><a href="${u('#por-que')}">Por qué REZÉ</a><a href="${u('#preguntas')}">Preguntas frecuentes</a></div>
     <div class="foot__col"><h4>Contacto</h4><a ${waAttrs(msgGeneric)}>WhatsApp</a><a href="${cfg.instagram.url}" target="_blank" rel="noopener">Instagram @${cfg.instagram.handle}</a><span>${cfg.location.city}, ${cfg.location.region} · Envíos locales y nacionales</span></div>
