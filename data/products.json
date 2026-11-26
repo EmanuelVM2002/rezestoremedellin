@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "goku-ssj-dragon-ball-z",
+    "name": "Goku SSJ",
+    "series": "Dragon Ball Z",
+    "category": "dragon-ball",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "consultar",
+    "tags": [
+      "novedad"
+    ],
+    "addedAt": "2026-11-25",
+    "images": [
+      "goku-ssj-1.webp"
+    ],
+    "highlights": [],
+    "specs": {},
+    "_fuente": "Publicación de Instagram del 25-nov-2026. Sin precio ni stock publicados."
+  },
+  {
+    "slug": "ryuk-death-note",
+    "name": "Ryuk",
+    "series": "Death Note",
+    "category": "otros-anime",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "disponible",
+    "tags": [
+      "novedad",
+      "stock"
+    ],
+    "addedAt": "2026-11-24",
+    "images": [],
+    "highlights": [
+      "Material PVC",
+      "Nuevo en excelente estado",
+      "No requiere base: figura de pose fija"
+    ],
+    "specs": {
+      "Material": "PVC",
+      "Estado": "Nuevo, excelente estado",
+      "Base": "No requiere (pose fija)"
+    },
+    "_fuente": "Publicación de Instagram del 24-nov-2026 (“¡Disponible en stock!”)."
+  },
+  {
+    "slug": "hiromi-higuruma-jujutsu-kaisen",
+    "name": "Hiromi Higuruma",
+    "series": "Jujutsu Kaisen",
+    "category": "jujutsu-kaisen",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "consultar",
+    "tags": [
+      "novedad"
+    ],
+    "addedAt": "2026-11-23",
+    "images": [],
+    "highlights": [],
+    "specs": {},
+    "_fuente": "Publicación de Instagram del 23-nov-2026. Sin precio ni stock publicados."
+  },
+  {
+    "slug": "gai-sensei-naruto-shippuden",
+    "name": "Gai Sensei",
+    "series": "Naruto Shippuden",
+    "category": "naruto",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "disponible",
+    "tags": [
+      "novedad",
+      "stock"
+    ],
+    "addedAt": "2026-11-21",
+    "images": [
+      "gai-sensei-1.webp"
+    ],
+    "highlights": [
+      "Gran detalle",
+      "Nueva en caja original"
+    ],
+    "specs": {
+      "Estado": "Nueva, en caja original"
+    },
+    "_fuente": "Publicación de Instagram del 21-nov-2026 (“¡Disponible en stock!”)."
+  },
+  {
+    "slug": "douma-demon-slayer",
+    "name": "Douma",
+    "series": "Demon Slayer",
+    "category": "demon-slayer",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "consultar",
+    "tags": [
+      "novedad"
+    ],
+    "addedAt": "2026-11-20",
+    "images": [
+      "douma-1.webp"
+    ],
+    "highlights": [],
+    "specs": {},
+    "_fuente": "Publicación de Instagram del 20-nov-2026. Sin precio ni stock publicados."
+  },
+  {
+    "slug": "ichigo-kurosaki-bleach",
+    "name": "Ichigo Kurosaki",
+    "series": "Bleach",
+    "category": "otros-anime",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "consultar",
+    "tags": [],
+    "addedAt": "2026-11-19",
+    "images": [
+      "ichigo-kurosaki-1.webp"
+    ],
+    "highlights": [],
+    "specs": {},
+    "_fuente": "Foto aportada por el cliente. Fecha aproximada solo para ordenar; sin precio ni stock."
+  },
+  {
+    "slug": "yor-forger-spy-x-family",
+    "name": "Yor Forger",
+    "series": "Spy x Family",
+    "category": "otros-anime",
+    "type": "Figura de colección",
+    "price": null,
+    "availability": "consultar",
+    "tags": [],
+    "addedAt": "2026-11-18",
+    "images": [
+      "yor-forger-1.webp"
+    ],
+    "highlights": [],
+    "specs": {},
+    "_fuente": "Foto aportada por el cliente. Fecha aproximada solo para ordenar; sin precio ni stock."
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "name": "REZÉ STORE MEDELLÍN",
+  "shortName": "REZÉ STORE",
+  "siteUrl": "",
+  "base": "/reze-store/",
+  "lang": "es-CO",
+  "title": "Figuras de anime y coleccionables en Medellín | REZÉ STORE",
+  "description": "Tienda de figuras de anime y cultura geek en Medellín. Piezas de colección 100% garantizadas, envíos locales y nacionales. Consulta y compra por WhatsApp.",
+  "keywords": "figuras de anime Medellín, figuras de colección Colombia, coleccionables anime, tienda geek Medellín, figuras Dragon Ball, figuras Naruto, figuras Jujutsu Kaisen, figuras Demon Slayer",
+
+  "instagram": {
+    "handle": "rezestoremedellin",
+    "url": "https://www.instagram.com/rezestoremedellin/"
+  },
+
+  "whatsapp": {
+    "link": "https://wa.me/message/EQGGBWU2JFN6N1",
+    "number": "573218554965",
+    "numberDisplay": "321 855 4965",
+    "verified": false,
+    "_nota": "El número se leyó de una publicación de Instagram. Mientras 'verified' sea false, los botones usan el enlace oficial de la bio y copian el mensaje prellenado al portapapeles. Cuando el cliente confirme el número, cambiar 'verified' a true y los mensajes saldrán prellenados directamente."
+  },
+
+  "location": {
+    "city": "Medellín",
+    "region": "Antioquia",
+    "country": "CO",
+    "badge": "Domicilio disponible",
+    "_nota": "Las publicaciones dicen 'Bello Ant. · Domicilio disponible'. Confirmar con el cliente si la tienda se presenta como Medellín, Bello o ambas."
+  },
+
+  "promo": {
+    "enabled": true,
+    "label": "BLACK WEEK",
+    "text": "Hasta 10% OFF · del 23 al 29 de noviembre",
+    "cta": "Ver la colección",
+    "endsAt": "2026-11-29T23:59:59-05:00",
+    "_nota": "Tomado de la publicación del 23-nov-2026. La barra se oculta sola al pasar 'endsAt'."
+  },
+
+  "categories": [
+    { "key": "dragon-ball",     "label": "Dragon Ball",              "accent": "#ff9d1a" },
+    { "key": "naruto",          "label": "Naruto",                   "accent": "#ff6a1f" },
+    { "key": "one-piece",       "label": "One Piece",                "accent": "#ff3b3b" },
+    { "key": "demon-slayer",    "label": "Demon Slayer",             "accent": "#e8c15a" },
+    { "key": "jujutsu-kaisen",  "label": "Jujutsu Kaisen",           "accent": "#e11d2e" },
+    { "key": "chainsaw-man",    "label": "Chainsaw Man",             "accent": "#ff4d2e" },
+    { "key": "otros-anime",     "label": "Otros universos del anime","accent": "#9a8cff" },
+    { "key": "cultura-geek",    "label": "Coleccionables y cultura geek", "accent": "#2fd24a" }
+  ],
+
+  "universes": [
+    "Dragon Ball", "Naruto", "One Piece", "Demon Slayer", "Jujutsu Kaisen",
+    "Chainsaw Man", "Death Note", "Digimon", "Spy x Family", "The Legend of Zelda"
+  ],
+
+  "featuredTabs": [
+    { "tag": "novedad",  "label": "Novedades" },
+    { "tag": "stock",    "label": "En stock" },
+    { "tag": "buscada",  "label": "Más buscadas" },
+    { "tag": "coleccion","label": "Colecciones destacadas" },
+    { "tag": "especial", "label": "Piezas especiales" }
+  ]
+}
